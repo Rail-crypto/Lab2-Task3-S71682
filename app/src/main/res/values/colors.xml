@@ -1,5 +1,7 @@
 <resources>
     <dimen name="space_16">16dp</dimen>
     <dimen name="space_8">8dp</dimen>
-    <color name="surfaceVariant">#E0E3EB</color>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_2">2dp</dimen>
+    <color name="surfaceVariant">#E7E0EB</color>
 </resources>

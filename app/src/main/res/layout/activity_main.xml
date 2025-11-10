@@ -22,7 +22,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:inputType="textEmailAddress"
-            android:hint="@string/hint_email" />
+            android:hint="@string/hint_email"/>
     </com.google.android.material.textfield.TextInputLayout>
 
     <com.google.android.material.textfield.TextInputLayout
@@ -30,18 +30,17 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="@dimen/space_16"
-        android:hint="@string/hint_password"
+        android:hint="@string/label_password"
         app:endIconMode="password_toggle"
-        app:layout_constraintTop_toBottomOf="@+id/tilEmail"
+        app:layout_constraintTop_toBottomOf="@id/tilEmail"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
-
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/edtPassword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:inputType="textPassword"
-            android:hint="@string/hint_password" />
+            android:hint="@string/hint_password"/>
     </com.google.android.material.textfield.TextInputLayout>
 
     <com.google.android.material.materialswitch.MaterialSwitch
@@ -50,7 +49,7 @@
         android:layout_height="wrap_content"
         android:text="@string/switch_newsletter"
         android:layout_marginTop="@dimen/space_16"
-        app:layout_constraintTop_toBottomOf="@+id/tilPassword"
+        app:layout_constraintTop_toBottomOf="@id/tilPassword"
         app:layout_constraintStart_toStartOf="parent" />
 
     <com.google.android.material.textfield.TextInputLayout
@@ -60,15 +59,14 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="@dimen/space_16"
         android:hint="@string/label_interest"
-        app:layout_constraintTop_toBottomOf="@+id/switchNewsletter"
+        app:layout_constraintTop_toBottomOf="@id/switchNewsletter"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
-
         <AutoCompleteTextView
             android:id="@+id/actInterest"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:inputType="none" />
+            android:importantForAccessibility="no"/>
     </com.google.android.material.textfield.TextInputLayout>
 
     <TextView
@@ -77,18 +75,17 @@
         android:layout_height="wrap_content"
         android:text="@string/seek_label"
         android:layout_marginTop="@dimen/space_16"
-        app:layout_constraintTop_toBottomOf="@+id/tilInterest"
-        app:layout_constraintStart_toStartOf="parent" />
-
+        app:layout_constraintTop_toBottomOf="@id/tilInterest"
+        app:layout_constraintStart_toStartOf="parent"/>
     <SeekBar
         android:id="@+id/seekTextSize"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:max="30"
         android:progress="16"
-        app:layout_constraintTop_toBottomOf="@+id/tvSeekLabel"
+        app:layout_constraintTop_toBottomOf="@id/tvSeekLabel"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"/>
 
     <TextView
         android:id="@+id/tvPreview"
@@ -96,9 +93,9 @@
         android:layout_height="wrap_content"
         android:text="Preview text size"
         android:layout_marginTop="@dimen/space_8"
-        app:layout_constraintTop_toBottomOf="@+id/seekTextSize"
+        app:layout_constraintTop_toBottomOf="@id/seekTextSize"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"/>
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnCreate"
@@ -106,9 +103,9 @@
         android:layout_height="wrap_content"
         android:text="@string/btn_create"
         android:layout_marginTop="@dimen/space_16"
-        app:layout_constraintTop_toBottomOf="@+id/tvPreview"
+        app:layout_constraintTop_toBottomOf="@id/tvPreview"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"/>
 
     <TextView
         android:id="@+id/tvResult"
@@ -116,8 +113,7 @@
         android:layout_height="wrap_content"
         android:text=""
         android:layout_marginTop="@dimen/space_16"
-        app:layout_constraintTop_toBottomOf="@+id/btnCreate"
+        app:layout_constraintTop_toBottomOf="@id/btnCreate"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
-
+        app:layout_constraintEnd_toEndOf="parent"/>
 </androidx.constraintlayout.widget.ConstraintLayout>
